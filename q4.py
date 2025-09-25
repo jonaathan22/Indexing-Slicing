@@ -3,5 +3,5 @@
 #Output: "ataScienc"
 
 data = input("")
-results = data[1:10]
+results = data[1:-1]
 print(results)
