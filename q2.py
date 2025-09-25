@@ -3,6 +3,9 @@
 #Output: "eniStD"
 
 Data = input("")
-result = Data[::-1] 
-answer = result[::2]         
-print(answer)
+result = Data[::-2]    
+print(result)
+
+
+# or 
+Data[::-2]

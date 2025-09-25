@@ -5,5 +5,6 @@ slicing = x[4:9]
 print(slicing)
 
 # or 
+x = input("enter input : ")
 
 print(x[4:9])
